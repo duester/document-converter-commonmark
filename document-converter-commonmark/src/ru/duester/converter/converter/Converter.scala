@@ -1,4 +1,4 @@
-package ru.duester.converter
+package ru.duester.converter.converter
 
 import org.commonmark.node.BlockQuote
 import org.commonmark.node.BulletList

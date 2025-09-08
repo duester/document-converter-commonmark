@@ -6,6 +6,7 @@ import ru.duester.converter.converter.*
 import zio.Unsafe
 
 import Converter.given
+import converter.Converter
 
 object Main:
   def main(args: Array[String]): Unit =
